@@ -1,0 +1,6 @@
+{
+  "name": "Ceylon Skin",
+  "description": "Premium natural skincare brand offering personalized solutions and luxury e-commerce experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
